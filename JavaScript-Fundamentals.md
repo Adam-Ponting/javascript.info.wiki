@@ -1,3 +1,6 @@
-# 2.1 Hello World
-## 2.2 Code Structure
+### 2.1 Hello World
+* no need to use `type="text/javascript"`
+* `/pathname` is absolute
+* `pathname` is relative
+### 2.2 Code Structure
 ### 2.3 The modern mode, "use strict"
